@@ -10,7 +10,7 @@ This page gives a brief description of the project. Detailing it's functions, ho
 
 ## 2. Technologies
 
-This outlines the technologies used in the project and how to set up their necessary environments. 
+An outline of the technologies used in the project, and how to set up their necessary environments. 
 
 ## 3. System Architecture
 
@@ -18,9 +18,11 @@ A plan outlying the structures of the software system, including the languages a
 
 ## 4. Software Life cycle
 
-
+This details the steps that provided a model for the development and management of our application.  
 
 ## 5. Project Management
+
+
 ## 6. Testing
 ## 7. Research
 ## 8. References

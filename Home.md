@@ -14,7 +14,7 @@ An outline of the technologies used in the project, and how to set up their nece
 
 ## 3. System Architecture
 
-A plan outlying the structures of the software system, including the languages and coding practices used to create the necessary structures. 
+A plan outlining the structures of the software system, including the languages and coding practices used to create the necessary structures. 
 
 ## 4. Software Life cycle
 
@@ -22,13 +22,14 @@ This details the steps that provided a model for the development and management 
 
 ## 5. Project Management
 
-A description of the project tools used throughout the project, and the management of the project. 
+A description of the project tools used throughout, and the management of the project. 
 
 ## 6. Testing
 
 
 
 ## 7. Research
+
 
 
 ## 8. References

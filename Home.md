@@ -22,7 +22,10 @@ This details the steps that provided a model for the development and management 
 
 ## 5. Project Management
 
+A description of the project tools used throughout the project, and the management of the project. 
 
 ## 6. Testing
+
+
 ## 7. Research
 ## 8. References

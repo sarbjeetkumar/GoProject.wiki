@@ -7,7 +7,7 @@ A complete outline of our group project for Emerging Technologies. Found within 
 2. Technologies
 3. System Architecture
 4. Software Life cycle
- i Sprint 1
+4.1 Sprint 1
 5. Project Management
 6. Testing
 7. Research

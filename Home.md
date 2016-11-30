@@ -1,7 +1,7 @@
 # Welcome to the GoProject wiki!
 
 A complete outline of our group project for Emerging Technologies. 
-Found within are ten pages of content. Each outlining a different aspect of the work involved. They are as follows: 
+Found within are eight pages of content. Each outlining a different aspect of the work involved. They are as follows: 
 
 
 ## 1. Introduction
@@ -30,9 +30,8 @@ A description of the project tools used throughout, and the management of the pr
 
 ## 7. Research
 
-
-
+This page documents the research that was involved in producing this project.
+ 
 ## 8. References
 
-
-
+A list of references to 

@@ -32,11 +32,10 @@ This page documents the research that was involved in producing this project.
 
 A list of the obstacles encountered in this project, and what steps were taken to resolve them. Also, what effects unresolved issues had on the future development of the project.
 
-## 8. Conclusions
+## 8. Conclusions 
 
-
+A reflection of the work carried out. What lessons were learnt, and what we would do differently.  
 
 ## 9. References
 
-
-
+A list of links to the information used from other sources during the development of this project. 

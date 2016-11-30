@@ -28,6 +28,15 @@ A description of the project tools used throughout, and the management of the pr
 
 This page documents the research that was involved in producing this project.
  
-## 7. References
+## 7. Problems
 
-A list of references to 
+A list of the obstacles encountered in this project, and what steps were taken to resolve them. Also, what effects unresolved issues had on the future development of the project.
+
+## 8. Conclusions
+
+
+
+## 9. References
+
+
+

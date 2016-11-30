@@ -5,8 +5,17 @@ Found within are ten pages of content. Each outlining a different aspect of the 
 
 
 1. Introduction
+
+This page gives a brief description of the project. Detailing it's functions, how it was developed and where to access it online.   
+
 2. Technologies
+
+This outlines the technologies used in the project and how to set up their necessary environments. 
+
 3. System Architecture
+
+A 
+
 4. Software Life cycle
 5. Project Management
 6. Testing

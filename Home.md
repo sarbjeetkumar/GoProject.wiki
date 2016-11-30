@@ -24,14 +24,10 @@ This details the steps that provided a model for the development and management 
 
 A description of the project tools used throughout, and the management of the project. 
 
-## 6. Testing
-
-
-
-## 7. Research
+## 6. Research
 
 This page documents the research that was involved in producing this project.
  
-## 8. References
+## 7. References
 
 A list of references to 

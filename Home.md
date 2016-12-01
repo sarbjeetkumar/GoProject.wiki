@@ -4,15 +4,15 @@ A complete outline of our group project for Emerging Technologies.
 Found within are eight pages of content. Each outlining a different aspect of the work involved. They are as follows: 
 
 
-## 1. Introduction
+## [1. Introduction](https://github.com/sarbjeetkumar/GoProject/wiki/1.-Introduction)
 
 This page gives a brief description of the project. Detailing it's functions, how it was developed and where to access it online.   
 
-## 2. Technologies
+## 2. [Technologies](https://github.com/sarbjeetkumar/GoProject/wiki/2.-Technologies)
 
 An outline of the technologies used in the project, and how to set up their necessary environments. 
 
-## 3. System Architecture
+## 3. [System Architecture](https://github.com/sarbjeetkumar/GoProject/wiki/3.-System Architecture)
 
 A plan outlining the structures of the software system, including the languages and coding practices used to create the necessary structures. 
 

@@ -1,7 +1,7 @@
 # Welcome to the GoProject wiki!
 
 A complete outline of our group project for Emerging Technologies. 
-Found within are eight pages of content. Each outlining a different aspect of the work involved. They are as follows: 
+Found within are nine pages of content. Each outlining a different aspect of the work involved. They are as follows: 
 
 
 ## [1. Introduction](https://github.com/sarbjeetkumar/GoProject/wiki/1.-Introduction)
